@@ -83,8 +83,8 @@ Log the full order summary using a **template literal** (backticks). Include `st
 
 ### 🔟 Intro to Arrays & Objects
 - Create an array `toppings` with 3 items
-- Create an object `order` with keys: `customer`, `flavor`, `isDelivered` (set to `false`)
-- After the pizza arrives, update `isDelivered` to `true`
+<!-- - Create an object `order` with keys: `customer`, `flavor`, `isDelivered` (set to `false`)
+- After the pizza arrives, update `isDelivered` to `true` -->
 
 ---
 
